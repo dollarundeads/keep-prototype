@@ -1,0 +1,318 @@
+{
+  "actors": {
+    "lena": {
+      "handle": "lena.eth",
+      "verified": true,
+      "color": "#7C5CE0",
+      "followers": 12840,
+      "performance": {
+        "7d": 4.8,
+        "30d": 21.2,
+        "1y": 168.4
+      },
+      "style": "Equities & majors",
+      "holdings": [
+        {
+          "asset_id": "apple",
+          "pct": 24
+        },
+        {
+          "asset_id": "sp500",
+          "pct": 22
+        },
+        {
+          "asset_id": "nvidia",
+          "pct": 15
+        },
+        {
+          "asset_id": "ethereum",
+          "pct": 12
+        },
+        {
+          "asset_id": "gold",
+          "pct": 9
+        },
+        {
+          "asset_id": "usdc",
+          "pct": 18
+        }
+      ]
+    },
+    "marcus": {
+      "handle": "marcus",
+      "verified": true,
+      "color": "#0E9CD8",
+      "followers": 8412,
+      "performance": {
+        "7d": 2.2,
+        "30d": 11.8,
+        "1y": 74.1
+      },
+      "style": "Commodities & yield",
+      "holdings": [
+        {
+          "asset_id": "gold",
+          "pct": 30
+        },
+        {
+          "asset_id": "silver",
+          "pct": 12
+        },
+        {
+          "asset_id": "usdy",
+          "pct": 22
+        },
+        {
+          "asset_id": "morpho-steakhouse-usdc",
+          "pct": 16
+        },
+        {
+          "asset_id": "bitcoin",
+          "pct": 10
+        },
+        {
+          "asset_id": "usdc",
+          "pct": 10
+        }
+      ]
+    },
+    "kim": {
+      "handle": "degenkim",
+      "verified": true,
+      "color": "#C554B8",
+      "followers": 22105,
+      "performance": {
+        "7d": 18.4,
+        "30d": 42.6,
+        "1y": 96.2
+      },
+      "style": "Memecoins",
+      "holdings": [
+        {
+          "asset_id": "moodeng",
+          "pct": 18
+        },
+        {
+          "asset_id": "pengu",
+          "pct": 16
+        },
+        {
+          "asset_id": "dogwifhat",
+          "pct": 14
+        },
+        {
+          "asset_id": "fartcoin",
+          "pct": 9
+        },
+        {
+          "asset_id": "solana",
+          "pct": 23
+        },
+        {
+          "asset_id": "usdc",
+          "pct": 20
+        }
+      ]
+    },
+    "sofia": {
+      "handle": "sofia.sol",
+      "verified": false,
+      "color": "#E0603B",
+      "followers": 981,
+      "performance": {
+        "7d": -3.1,
+        "30d": 6.2,
+        "1y": 22.8
+      },
+      "style": "Mixed",
+      "holdings": [
+        {
+          "asset_id": "solana",
+          "pct": 25
+        },
+        {
+          "asset_id": "dogecoin",
+          "pct": 15
+        },
+        {
+          "asset_id": "tesla",
+          "pct": 18
+        },
+        {
+          "asset_id": "usdc",
+          "pct": 42
+        }
+      ]
+    },
+    "arjun": {
+      "handle": "arjun",
+      "verified": true,
+      "color": "#0BA360",
+      "followers": 5320,
+      "performance": {
+        "7d": 0.4,
+        "30d": 2.1,
+        "1y": 14.6
+      },
+      "style": "Yield & stables",
+      "holdings": [
+        {
+          "asset_id": "morpho-steakhouse-usdc",
+          "pct": 34
+        },
+        {
+          "asset_id": "usdy",
+          "pct": 26
+        },
+        {
+          "asset_id": "susde",
+          "pct": 18
+        },
+        {
+          "asset_id": "usdc",
+          "pct": 22
+        }
+      ]
+    },
+    "tomas": {
+      "handle": "tomas.fi",
+      "verified": true,
+      "color": "#C77F00",
+      "followers": 3894,
+      "performance": {
+        "7d": 3.6,
+        "30d": 9.4,
+        "1y": 51.3
+      },
+      "style": "L1s & DeFi",
+      "holdings": [
+        {
+          "asset_id": "ethereum",
+          "pct": 28
+        },
+        {
+          "asset_id": "solana",
+          "pct": 22
+        },
+        {
+          "asset_id": "chainlink",
+          "pct": 13
+        },
+        {
+          "asset_id": "uniswap",
+          "pct": 10
+        },
+        {
+          "asset_id": "aave",
+          "pct": 9
+        },
+        {
+          "asset_id": "usdc",
+          "pct": 18
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "e1",
+      "type": "cohort_rotation",
+      "mins_ago": 12,
+      "from_category": "memecoins",
+      "to_category": "yield",
+      "headline": "Top traders are rotating into yield",
+      "detail": "18 of the top 100 traders moved 10%+ of their portfolio from Memecoins into Earning products this week."
+    },
+    {
+      "id": "e2",
+      "type": "category_entered",
+      "actor": "marcus",
+      "asset_id": "gold",
+      "mins_ago": 26,
+      "size_bucket": "$1k–10k",
+      "pct_portfolio": 8
+    },
+    {
+      "id": "e3",
+      "type": "position_closed",
+      "actor": "kim",
+      "asset_id": "pengu",
+      "mins_ago": 41,
+      "pnl_pct": 163.4,
+      "size_bucket": "$1k–10k"
+    },
+    {
+      "id": "e4",
+      "type": "aggregate_buy",
+      "asset_id": "nvidia",
+      "mins_ago": 55,
+      "count": 14,
+      "window": "today"
+    },
+    {
+      "id": "e5",
+      "type": "position_opened",
+      "actor": "lena",
+      "asset_id": "sp500",
+      "mins_ago": 70,
+      "size_bucket": "$10k–100k",
+      "pct_portfolio": 22
+    },
+    {
+      "id": "e6",
+      "type": "position_opened",
+      "actor": "arjun",
+      "asset_id": "morpho-steakhouse-usdc",
+      "mins_ago": 95,
+      "size_bucket": "$10k–100k",
+      "pct_portfolio": 35
+    },
+    {
+      "id": "e7",
+      "type": "position_opened",
+      "actor": "sofia",
+      "asset_id": "dogwifhat",
+      "mins_ago": 110,
+      "size_bucket": "$100–1k",
+      "pct_portfolio": 4
+    },
+    {
+      "id": "e8",
+      "type": "position_closed",
+      "actor": "tomas",
+      "asset_id": "ethereum",
+      "mins_ago": 150,
+      "pnl_pct": 12.8,
+      "size_bucket": "$10k–100k"
+    },
+    {
+      "id": "e9",
+      "type": "aggregate_buy",
+      "asset_id": "bitcoin",
+      "mins_ago": 180,
+      "count": 9,
+      "window": "today"
+    },
+    {
+      "id": "e10",
+      "type": "position_opened",
+      "actor": "kim",
+      "asset_id": "moodeng",
+      "mins_ago": 210,
+      "size_bucket": "$100–1k",
+      "pct_portfolio": 2
+    }
+  ],
+  "profile": {
+    "handle": "jordan",
+    "verified_since": "March 2026",
+    "followers": 214,
+    "following": 87,
+    "tier": "T1",
+    "performance": {
+      "7d": 2.1,
+      "30d": 6.4,
+      "1y": 38.2
+    }
+  }
+}

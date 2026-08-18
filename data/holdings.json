@@ -1,0 +1,28 @@
+{
+  "user": { "handle": "jordan", "local_currency": "USD", "region": "NL" },
+  "positions": [
+    { "asset_id": "usdc", "quantity": 1850 },
+    { "asset_id": "usdt", "quantity": 640 },
+    { "asset_id": "eurc", "quantity": 200 },
+    { "asset_id": "morpho-steakhouse-usdc", "quantity": 1500, "apy": 5.1 },
+    { "asset_id": "usdy", "quantity": 1000, "apy": 4.6 },
+    { "asset_id": "bitcoin", "quantity": 0.021 },
+    { "asset_id": "ethereum", "quantity": 0.45 },
+    { "asset_id": "solana", "quantity": 8.2 },
+    { "asset_id": "steth", "quantity": 0.2, "apy": 3.1 },
+    { "asset_id": "chainlink", "quantity": 45 },
+    { "asset_id": "gold", "quantity": 0.35 },
+    { "asset_id": "apple", "quantity": 4.2 },
+    { "asset_id": "sp500", "quantity": 1.5 },
+    { "asset_id": "nvidia", "quantity": 2 },
+    { "asset_id": "maple-syrup-usdc", "quantity": 500, "apy": 7.8 },
+    { "asset_id": "dogwifhat", "quantity": 900 },
+    { "asset_id": "moodeng", "quantity": 15000 },
+    { "asset_id": "sol-2x-long", "quantity": 12 },
+    { "asset_id": "poly-fed-dec-2026-cut", "quantity": 400, "avg_price": 0.55 },
+    { "asset_id": "mad-lads", "token_ids": ["2311"] },
+    { "asset_id": "pudgy-penguins", "token_ids": ["4521"] },
+    { "asset_id": "popcat", "quantity": 3, "dust": true },
+    { "asset_id": "bonk", "quantity": 40000, "dust": true }
+  ]
+}

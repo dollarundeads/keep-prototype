@@ -1,0 +1,372 @@
+{
+  "usdc": {
+    "price": 1,
+    "chg_24h": 0,
+    "vol_24h": 7276640000
+  },
+  "usdt": {
+    "price": 1,
+    "chg_24h": 0.01,
+    "vol_24h": 43929600000
+  },
+  "eurc": {
+    "price": 1.09,
+    "chg_24h": -0.05,
+    "vol_24h": 7750400000
+  },
+  "pyusd": {
+    "price": 1,
+    "chg_24h": 0,
+    "vol_24h": 2656000000
+  },
+  "dai": {
+    "price": 1,
+    "chg_24h": 0,
+    "vol_24h": 2956800000
+  },
+  "usde": {
+    "price": 1,
+    "chg_24h": 0.02,
+    "vol_24h": 3283200000
+  },
+  "morpho-steakhouse-usdc": {
+    "price": 1,
+    "chg_24h": 0.01,
+    "vol_24h": 241920000
+  },
+  "morpho-gauntlet-usdc-core": {
+    "price": 1,
+    "chg_24h": 0.01,
+    "vol_24h": 74880000
+  },
+  "morpho-moonwell-flagship-usdc": {
+    "price": 1,
+    "chg_24h": 0.01,
+    "vol_24h": 283200000
+  },
+  "usdy": {
+    "price": 1.07,
+    "chg_24h": 0.01,
+    "vol_24h": 127920000
+  },
+  "buidl": {
+    "price": 1,
+    "chg_24h": 0,
+    "vol_24h": 232320000
+  },
+  "susde": {
+    "price": 1.18,
+    "chg_24h": 0.03,
+    "vol_24h": 102720000
+  },
+  "bitcoin": {
+    "price": 114850,
+    "chg_24h": 1.8,
+    "vol_24h": 55910400000
+  },
+  "ethereum": {
+    "price": 4180,
+    "chg_24h": 2.4,
+    "vol_24h": 16870400000
+  },
+  "solana": {
+    "price": 208.4,
+    "chg_24h": -1.2,
+    "vol_24h": 7858880000
+  },
+  "bnb": {
+    "price": 892,
+    "chg_24h": 0.6,
+    "vol_24h": 1198080000
+  },
+  "avalanche": {
+    "price": 31.2,
+    "chg_24h": -0.8,
+    "vol_24h": 695040000
+  },
+  "ton": {
+    "price": 4.9,
+    "chg_24h": 1.1,
+    "vol_24h": 354560000
+  },
+  "sui": {
+    "price": 3.4,
+    "chg_24h": -2.1,
+    "vol_24h": 636160000
+  },
+  "cardano": {
+    "price": 0.72,
+    "chg_24h": 0.4,
+    "vol_24h": 424960000
+  },
+  "near": {
+    "price": 4.1,
+    "chg_24h": 1.9,
+    "vol_24h": 565760000
+  },
+  "aptos": {
+    "price": 7.8,
+    "chg_24h": -0.3,
+    "vol_24h": 526080000
+  },
+  "arbitrum": {
+    "price": 0.84,
+    "chg_24h": 2.2,
+    "vol_24h": 660480000
+  },
+  "optimism": {
+    "price": 1.42,
+    "chg_24h": 1.5,
+    "vol_24h": 1533440000
+  },
+  "polygon": {
+    "price": 0.51,
+    "chg_24h": -1.4,
+    "vol_24h": 1034240000
+  },
+  "starknet": {
+    "price": 0.38,
+    "chg_24h": 0.9,
+    "vol_24h": 499200000
+  },
+  "uniswap": {
+    "price": 11.6,
+    "chg_24h": 3.1,
+    "vol_24h": 1555200000
+  },
+  "chainlink": {
+    "price": 24.8,
+    "chg_24h": 2.7,
+    "vol_24h": 1419520000
+  },
+  "aave": {
+    "price": 312,
+    "chg_24h": 1.2,
+    "vol_24h": 1219840000
+  },
+  "jupiter": {
+    "price": 0.93,
+    "chg_24h": -2.6,
+    "vol_24h": 1378560000
+  },
+  "morpho": {
+    "price": 2.84,
+    "chg_24h": 4.2,
+    "vol_24h": 1427200000
+  },
+  "lido": {
+    "price": 1.35,
+    "chg_24h": 0.8,
+    "vol_24h": 1016320000
+  },
+  "steth": {
+    "price": 4165,
+    "chg_24h": 2.4,
+    "vol_24h": 872960000
+  },
+  "msol": {
+    "price": 268.1,
+    "chg_24h": -1.1,
+    "vol_24h": 682240000
+  },
+  "sol-2x-long": {
+    "price": 18.2,
+    "chg_24h": -2.5,
+    "vol_24h": 1111040000
+  },
+  "eth-3x-long": {
+    "price": 6.4,
+    "chg_24h": 7.3,
+    "vol_24h": 760320000
+  },
+  "gold": {
+    "price": 3412,
+    "chg_24h": 0.4,
+    "vol_24h": 121248000
+  },
+  "silver": {
+    "price": 41.2,
+    "chg_24h": 0.9,
+    "vol_24h": 58320000
+  },
+  "uranium": {
+    "price": 22.6,
+    "chg_24h": 1.6,
+    "vol_24h": 82224000
+  },
+  "apple": {
+    "price": 246.3,
+    "chg_24h": 0.7,
+    "vol_24h": 29440000
+  },
+  "tesla": {
+    "price": 322.1,
+    "chg_24h": -1.9,
+    "vol_24h": 34368000
+  },
+  "nvidia": {
+    "price": 181.4,
+    "chg_24h": 2.3,
+    "vol_24h": 60864000
+  },
+  "alphabet": {
+    "price": 204.8,
+    "chg_24h": 0.5,
+    "vol_24h": 76096000
+  },
+  "meta": {
+    "price": 731.2,
+    "chg_24h": 1.1,
+    "vol_24h": 78272000
+  },
+  "amazon": {
+    "price": 228.6,
+    "chg_24h": 0.3,
+    "vol_24h": 37760000
+  },
+  "microsoft": {
+    "price": 512.4,
+    "chg_24h": 0.9,
+    "vol_24h": 31488000
+  },
+  "netflix": {
+    "price": 1195,
+    "chg_24h": -0.6,
+    "vol_24h": 56576000
+  },
+  "coinbase": {
+    "price": 341.7,
+    "chg_24h": 3.4,
+    "vol_24h": 55808000
+  },
+  "strategy": {
+    "price": 388.2,
+    "chg_24h": 4.8,
+    "vol_24h": 40768000
+  },
+  "robinhood": {
+    "price": 98.4,
+    "chg_24h": 2.1,
+    "vol_24h": 45056000
+  },
+  "circle": {
+    "price": 154.3,
+    "chg_24h": -2.4,
+    "vol_24h": 72320000
+  },
+  "sp500": {
+    "price": 611.5,
+    "chg_24h": 0.4,
+    "vol_24h": 78464000
+  },
+  "nasdaq100": {
+    "price": 544.2,
+    "chg_24h": 0.6,
+    "vol_24h": 67392000
+  },
+  "centrifuge-new-silver": {
+    "price": 1.02,
+    "chg_24h": 0,
+    "vol_24h": 4041600
+  },
+  "maple-syrup-usdc": {
+    "price": 1.04,
+    "chg_24h": 0.01,
+    "vol_24h": 9360000
+  },
+  "realt-detroit-portfolio": {
+    "price": 52.4,
+    "chg_24h": 0,
+    "vol_24h": 4003200
+  },
+  "dogwifhat": {
+    "price": 0.91,
+    "chg_24h": -4.2,
+    "vol_24h": 57792000
+  },
+  "bonk": {
+    "price": 0.0000112,
+    "chg_24h": -3.1,
+    "vol_24h": 183552000
+  },
+  "pepe": {
+    "price": 0.0000084,
+    "chg_24h": 5.6,
+    "vol_24h": 91392000
+  },
+  "moodeng": {
+    "price": 0.021,
+    "chg_24h": -8.4,
+    "vol_24h": 179904000
+  },
+  "pengu": {
+    "price": 0.024,
+    "chg_24h": 12.1,
+    "vol_24h": 98496000
+  },
+  "fartcoin": {
+    "price": 0.62,
+    "chg_24h": -6.2,
+    "vol_24h": 215040000
+  },
+  "official-trump": {
+    "price": 6.1,
+    "chg_24h": -2.8,
+    "vol_24h": 149376000
+  },
+  "shiba-inu": {
+    "price": 0.0000098,
+    "chg_24h": 0.9,
+    "vol_24h": 187392000
+  },
+  "dogecoin": {
+    "price": 0.162,
+    "chg_24h": 1.4,
+    "vol_24h": 175872000
+  },
+  "popcat": {
+    "price": 0.21,
+    "chg_24h": -5.1,
+    "vol_24h": 182208000
+  },
+  "poly-fed-dec-2026-cut": {
+    "price": 0.62,
+    "chg_24h": 3.3,
+    "vol_24h": 3955200
+  },
+  "poly-us-recession-2026": {
+    "price": 0.14,
+    "chg_24h": -6.7,
+    "vol_24h": 11571200
+  },
+  "poly-world-series-2026-dodgers": {
+    "price": 0.31,
+    "chg_24h": 10.7,
+    "vol_24h": 14988800
+  },
+  "kalshi-cpi-dec-2026-above-3": {
+    "price": 0.44,
+    "chg_24h": -2.2,
+    "vol_24h": 10227200
+  },
+  "pudgy-penguins": {
+    "price": 41200,
+    "chg_24h": 1.8,
+    "vol_24h": 1884800
+  },
+  "cryptopunks": {
+    "price": 178500,
+    "chg_24h": -0.4,
+    "vol_24h": 3436800
+  },
+  "mad-lads": {
+    "price": 14800,
+    "chg_24h": 3.2,
+    "vol_24h": 1641600
+  },
+  "milady-maker": {
+    "price": 9400,
+    "chg_24h": -1.6,
+    "vol_24h": 3120000
+  }
+}
